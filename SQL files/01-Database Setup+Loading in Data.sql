@@ -32,7 +32,7 @@ CREATE TABLE all_sales(
 --   SET GLOBAL local_infile = 1;
 --   and OPT_LOCAL_INFILE=1 in the MySQL Workbench connection settings.
 -- Use forward slashes in the path.
-LOAD DATA LOCAL INFILE 'C:/data/pp-2025.csv'
+LOAD DATA LOCAL INFILE 'C:/data/pp-2025.csv'   --  This is the path to where your file is downloaded
 INTO TABLE all_sales
 FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"';
 
