@@ -11,4 +11,6 @@ Greater London was the most expensive county by far (£698,602) and Blackpool th
 The overall average sale price was £372,356
 
 ## Power BI Dashboard
-![PDF of Dashboard](file:///C:/Users/Andrew%20Liu/Documents/MySQL/Housing%20project%202025.pdf)
+![Page 1](Findings/Page1.png)
+![Page 2](Findings/Page2.png)
+![Page 3](Findings/Page3.png)
