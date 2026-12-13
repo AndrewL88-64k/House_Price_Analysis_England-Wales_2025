@@ -11,6 +11,7 @@ SQL analysis of house prices in 2025 across over one million HM Land Registry re
 ![Page 1](Findings/Page1.png)
 ![Page 2](Findings/Page2.png)
 ![Page 3](Findings/Page3.png)
+![Full Dashboard](Findings/Housing_project_2025.pbix)
 
 ## Data
 HM Land Registry Price Paid Data, 2025 (England and Wales):
@@ -36,4 +37,4 @@ https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file
 
 ## Files
 - `SQL/` the scripts, in the order they were run
-- `Findings/` screenshots of the dashboard
+- `Findings/` screenshots of the dashboard and full Power BI dashboard
